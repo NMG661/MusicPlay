@@ -1,0 +1,96 @@
+MusicPlay — Licença de Uso (Licença Proprietária / Somente Binário)
+Copyright (c) 2026 MusicPlay. Todos os direitos reservados.
+
+--------------------------------------------------------------------------
+PORTUGUÊS
+--------------------------------------------------------------------------
+
+1. OBJETO
+Este repositório distribui exclusivamente o aplicativo MusicPlay em formato
+binário (arquivo APK) e sua documentação. O código-fonte do aplicativo não é
+publicado, disponibilizado, licenciado ou cedido.
+
+2. USO PERMITIDO
+É concedida ao usuário uma licença limitada, pessoal, gratuita, não exclusiva,
+não transferível e revogável para baixar e instalar o APK em dispositivos
+Android de sua posse ou controle, exclusivamente para uso pessoal e não
+comercial.
+
+3. RESTRIÇÕES
+Sem autorização prévia e por escrito do titular dos direitos, não é permitido:
+a) copiar, modificar, traduzir, adaptar ou criar obras derivadas do aplicativo;
+b) descompilar, desmontar, fazer engenharia reversa ou tentar extrair o
+   código-fonte, exceto na medida em que tal restrição seja vedada pela
+   legislação aplicável;
+c) redistribuir, sublicenciar, vender, alugar, arrendar ou disponibilizar o
+   APK (ou versões modificadas) a terceiros, no todo ou em parte;
+d) remover, ocultar ou alterar avisos de direitos autorais, marcas ou avisos
+   de licença;
+e) utilizar o aplicativo para violar direitos de terceiros ou a legislação
+   vigente.
+
+4. CONTEÚDO DO USUÁRIO
+O aplicativo é um player local. As músicas, capas, letras e demais arquivos
+reproduzidos pertencem aos seus respectivos autores e detentores de direitos.
+O usuário é o único responsável pelo conteúdo que acessa e reproduz.
+
+5. ISENÇÃO DE GARANTIAS
+O aplicativo é fornecido "NO ESTADO EM QUE SE ENCONTRA" ("AS IS"), sem
+garantias de qualquer natureza, expressas ou implícitas, incluindo, sem
+limitação, garantias de adequação a um propósito específico, ausência de erros
+ou não violação de direitos. Na máxima extensão permitida pela lei, o titular
+não será responsável por quaisquer danos diretos, indiretos, incidentais ou
+consequentes decorrentes do uso ou da impossibilidade de uso do aplicativo.
+
+6. RESCISÃO
+Esta licença termina automaticamente em caso de descumprimento de qualquer
+de suas condições. Ao término, o usuário deverá desinstalar e destruir todas
+as cópias do aplicativo.
+
+7. DISPOSIÇÕES GERAIS
+Este repositório não aceita contribuições de código-fonte. A licença está
+sujeita à legislação aplicável na jurisdição do titular dos direitos autorais.
+
+--------------------------------------------------------------------------
+ENGLISH
+--------------------------------------------------------------------------
+
+1. SCOPE
+This repository distributes only the MusicPlay application in binary form
+(the APK file) and its documentation. The source code is not published,
+provided, licensed or assigned.
+
+2. PERMITTED USE
+You are granted a limited, personal, free, non-exclusive, non-transferable
+and revocable license to download and install the APK on Android devices that
+you own or control, solely for personal, non-commercial use.
+
+3. RESTRICTIONS
+Without prior written permission from the copyright holder, you may not:
+a) copy, modify, translate, adapt or create derivative works of the app;
+b) decompile, disassemble, reverse engineer or attempt to extract source
+   code, except to the extent such restriction is prohibited by applicable
+   law;
+c) redistribute, sublicense, sell, rent, lease or otherwise make the APK (or
+   modified versions) available to any third party, in whole or in part;
+d) remove, obscure or alter any copyright, trademark or license notices;
+e) use the app to violate third-party rights or applicable law.
+
+4. USER CONTENT
+The app is a local player. Music, artwork, lyrics and other media reproduced
+by the app belong to their respective owners. Users are solely responsible
+for the content they access and play.
+
+5. DISCLAIMER OF WARRANTIES
+The app is provided "AS IS", without warranties of any kind, express or
+implied. To the maximum extent permitted by law, the copyright holder shall
+not be liable for any direct, indirect, incidental or consequential damages
+arising from the use of, or inability to use, the app.
+
+6. TERMINATION
+This license terminates automatically upon any breach of its terms. Upon
+termination, you must uninstall and destroy all copies of the app.
+
+7. GENERAL
+This repository does not accept source-code contributions. This license is
+governed by the applicable laws of the copyright holder's jurisdiction.

@@ -1,0 +1,14 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+*.iml
+.idea/
+.vscode/
+
+# Temporários
+*.tmp
+*.log
+~$*
