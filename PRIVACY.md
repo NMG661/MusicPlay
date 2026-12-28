@@ -55,4 +55,4 @@ Qualquer alteração será publicada neste repositório, com atualização da da
 
 ## Contato
 
-Dúvidas sobre esta política podem ser enviadas por meio das [Issues](https://github.com/SEU-USUARIO/MusicPlay/issues) do repositório.
+Dúvidas sobre esta política podem ser enviadas por meio das [Issues](https://github.com/NMG661/MusicPlay/issues) do repositório.

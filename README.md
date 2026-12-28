@@ -11,7 +11,7 @@
 [![Offline](https://img.shields.io/badge/100%25-offline-1B1B26?style=for-the-badge)](#privacidade-e-permiss%C3%B5es)
 [![Idiomas](https://img.shields.io/badge/idiomas-PT%20%7C%20EN%20%7C%20ES-FF5C00?style=for-the-badge)](#idiomas)
 
-[**⬇ Baixar APK (v3.14)**](https://github.com/SEU-USUARIO/MusicPlay/raw/main/apk/MusicPlay-v3.14.apk) · [Todas as versões](https://github.com/SEU-USUARIO/MusicPlay/releases) · [Changelog](CHANGELOG.md) · [Privacidade](PRIVACY.md)
+[**⬇ Baixar APK (v3.14)**](https://github.com/NMG661/MusicPlay/raw/main/apk/MusicPlay-v3.14.apk) · [Todas as versões](https://github.com/NMG661/MusicPlay/releases) · [Changelog](CHANGELOG.md) · [Privacidade](PRIVACY.md)
 
 </div>
 
@@ -27,7 +27,7 @@
 | **SHA-256** | `87D53650476BEFA9A5FB5FDE5AA4E6A9D74DED1537432981C4EE1D366B673259` |
 | **Licença** | Gratuito · proprietário (somente binário) · sem anúncios |
 
-**Baixar agora:** [MusicPlay-v3.14.apk](https://github.com/SEU-USUARIO/MusicPlay/raw/main/apk/MusicPlay-v3.14.apk)
+**Baixar agora:** [MusicPlay-v3.14.apk](https://github.com/NMG661/MusicPlay/raw/main/apk/MusicPlay-v3.14.apk)
 
 > O arquivo também fica em [`apk/MusicPlay-v3.14.apk`](apk/MusicPlay-v3.14.apk) neste repositório, com o hash em [`apk/SHA256SUMS.txt`](apk/SHA256SUMS.txt).
 > Este repositório distribui **apenas o APK e a documentação** — o código-fonte não é publicado.
@@ -115,7 +115,7 @@ Ele lê os arquivos de áudio (e também vídeos reproduzidos como áudio) diret
 
 ## 📥 Instalação
 
-1. Baixe o arquivo [`MusicPlay-v3.14.apk`](https://github.com/SEU-USUARIO/MusicPlay/raw/main/apk/MusicPlay-v3.14.apk) no seu celular Android.
+1. Baixe o arquivo [`MusicPlay-v3.14.apk`](https://github.com/NMG661/MusicPlay/raw/main/apk/MusicPlay-v3.14.apk) no seu celular Android.
 2. Se o Android pedir, permita **instalar apps de fontes desconhecidas** para o navegador ou gerenciador de arquivos usado no download.
 3. Abra o APK e toque em **Instalar**.
 4. Na primeira execução, conceda a permissão de **acesso a músicas/áudio** para montar sua biblioteca.
@@ -188,7 +188,7 @@ O Android permite no máximo 5 ações na notificação, e tocar/pausar é fixo.
 O Android limita atualizações periódicas de widgets para economizar bateria. O widget do MusicPlay atualiza ao trocar de faixa, pausar/retomar ou tocar nele (abre o app).
 
 **Encontrei um bug ou tenho uma sugestão. O que faço?**
-Abra uma [Issue](https://github.com/SEU-USUARIO/MusicPlay/issues) descrevendo o aparelho, a versão do Android e o que aconteceu. Você também pode acompanhar as novidades em [Releases](https://github.com/SEU-USUARIO/MusicPlay/releases).
+Abra uma [Issue](https://github.com/NMG661/MusicPlay/issues) descrevendo o aparelho, a versão do Android e o que aconteceu. Você também pode acompanhar as novidades em [Releases](https://github.com/NMG661/MusicPlay/releases).
 
 ---
 
@@ -220,6 +220,6 @@ Este repositório tem finalidade exclusiva de **distribuição do aplicativo em 
 
 Feito com carinho para quem ama música. 🎧
 
-[⬇ Baixar MusicPlay](https://github.com/SEU-USUARIO/MusicPlay/raw/main/apk/MusicPlay-v3.14.apk)
+[⬇ Baixar MusicPlay](https://github.com/NMG661/MusicPlay/raw/main/apk/MusicPlay-v3.14.apk)
 
 </div>

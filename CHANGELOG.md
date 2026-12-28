@@ -1,6 +1,6 @@
 # Changelog — MusicPlay
 
-Todas as versões distribuídas publicamente ficam neste repositório em [`apk/`](apk/) e, quando disponíveis, em [Releases](https://github.com/SEU-USUARIO/MusicPlay/releases).
+Todas as versões distribuídas publicamente ficam neste repositório em [`apk/`](apk/) e, quando disponíveis, em [Releases](https://github.com/NMG661/MusicPlay/releases).
 
 ## 3.14 — 28/12/2026
 
