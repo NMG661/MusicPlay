@@ -1,8 +1,27 @@
+## 3.15 — 29/12/2026
+
+**Mini player**
+- Arrastar para os lados troca de faixa com transição suave: o conteúdo desliza junto com o dedo (com leve rotação) e a próxima faixa entra deslizando.
+- Arrastar para cima expande o player.
+- Na barra do mini player: artista em cima e nome da música embaixo (como na referência).
+
+**Tela inicial**
+- Novo botão de definições (engrenagem) no canto superior direito.
+
+**Aba Álbum** (novamente)
+- Aba de álbuns virou grade em 2 colunas com capas grandes arredondadas.
+
+**Widget (4×2)**
+- Botões ±10 segundos (voltar/avançar 10s) — total de 7 controles.
+- Barra de progresso com tempo atual e duração (alinhados).
+- Opção "Texto grande" / "Texto muito grande".
+- Tema "Adaptado da arte do álbum" agora aplica desfoque na capa como fundo.
+
 # Changelog — MusicPlay
 
 Todas as versões distribuídas publicamente ficam neste repositório em [`apk/`](apk/) e, quando disponíveis, em [Releases](https://github.com/NMG661/MusicPlay/releases).
 
-## 3.14 — 28/12/2026
+## 3.15 — 28/12/2026
 
 **Notificação**
 - Os botões **Faixa anterior** e **Próxima faixa** agora aparecem por padrão na notificação.

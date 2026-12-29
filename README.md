@@ -6,12 +6,12 @@
 
 ### Seu player de música local, offline e sem anúncios para Android
 
-[![Versão](https://img.shields.io/badge/vers%C3%A3o-3.14-FFB701?style=for-the-badge)](CHANGELOG.md)
+[![Versão](https://img.shields.io/badge/vers%C3%A3o-3.15-FFB701?style=for-the-badge)](CHANGELOG.md)
 [![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#requisitos)
 [![Offline](https://img.shields.io/badge/100%25-offline-1B1B26?style=for-the-badge)](#privacidade-e-permiss%C3%B5es)
 [![Idiomas](https://img.shields.io/badge/idiomas-PT%20%7C%20EN%20%7C%20ES-FF5C00?style=for-the-badge)](#idiomas)
 
-[**⬇ Baixar APK (v3.14)**](https://github.com/NMG661/MusicPlay/raw/main/apk/MusicPlay-v3.14.apk) · [Todas as versões](https://github.com/NMG661/MusicPlay/releases) · [Changelog](CHANGELOG.md) · [Privacidade](PRIVACY.md)
+[**⬇ Baixar APK (v3.15)**](https://github.com/NMG661/MusicPlay/raw/main/apk/MusicPlay-v3.15.apk) · [Todas as versões](https://github.com/NMG661/MusicPlay/releases) · [Changelog](CHANGELOG.md) · [Privacidade](PRIVACY.md)
 
 </div>
 
@@ -21,15 +21,15 @@
 
 | | |
 |---|---|
-| **Versão atual** | 3.14 (versionCode 17) |
-| **Arquivo** | `MusicPlay-v3.14.apk` (4,4 MB) |
+| **Versão atual** | 3.15 (versionCode 18) |
+| **Arquivo** | `MusicPlay-v3.15.apk` (4,4 MB) |
 | **Requisitos** | Android 7.0 (API 24) ou superior |
-| **SHA-256** | `87D53650476BEFA9A5FB5FDE5AA4E6A9D74DED1537432981C4EE1D366B673259` |
+| **SHA-256** | `10EDEFFDE8E5D0B56871828C04B1C4879EEDC229027A353051AAAE5E80BCDF7D` |
 | **Licença** | Gratuito · proprietário (somente binário) · sem anúncios |
 
-**Baixar agora:** [MusicPlay-v3.14.apk](https://github.com/NMG661/MusicPlay/raw/main/apk/MusicPlay-v3.14.apk)
+**Baixar agora:** [MusicPlay-v3.15.apk](https://github.com/NMG661/MusicPlay/raw/main/apk/MusicPlay-v3.15.apk)
 
-> O arquivo também fica em [`apk/MusicPlay-v3.14.apk`](apk/MusicPlay-v3.14.apk) neste repositório, com o hash em [`apk/SHA256SUMS.txt`](apk/SHA256SUMS.txt).
+> O arquivo também fica em [`apk/MusicPlay-v3.15.apk`](apk/MusicPlay-v3.15.apk) neste repositório, com o hash em [`apk/SHA256SUMS.txt`](apk/SHA256SUMS.txt).
 > Este repositório distribui **apenas o APK e a documentação** — o código-fonte não é publicado.
 
 ---
@@ -115,7 +115,7 @@ Ele lê os arquivos de áudio (e também vídeos reproduzidos como áudio) diret
 
 ## 📥 Instalação
 
-1. Baixe o arquivo [`MusicPlay-v3.14.apk`](https://github.com/NMG661/MusicPlay/raw/main/apk/MusicPlay-v3.14.apk) no seu celular Android.
+1. Baixe o arquivo [`MusicPlay-v3.15.apk`](https://github.com/NMG661/MusicPlay/raw/main/apk/MusicPlay-v3.15.apk) no seu celular Android.
 2. Se o Android pedir, permita **instalar apps de fontes desconhecidas** para o navegador ou gerenciador de arquivos usado no download.
 3. Abra o APK e toque em **Instalar**.
 4. Na primeira execução, conceda a permissão de **acesso a músicas/áudio** para montar sua biblioteca.
@@ -128,10 +128,10 @@ Para **atualizar**, baixe a nova versão e instale por cima da atual: seus dados
 - Permissão de leitura de áudio/vídeo para acessar sua biblioteca local.
 
 ### Verificar a integridade do download (opcional)
-O SHA-256 do APK da versão 3.14 é:
+O SHA-256 do APK da versão 3.15 é:
 
 ```text
-87D53650476BEFA9A5FB5FDE5AA4E6A9D74DED1537432981C4EE1D366B673259
+10EDEFFDE8E5D0B56871828C04B1C4879EEDC229027A353051AAAE5E80BCDF7D
 ```
 
 ---
@@ -196,7 +196,7 @@ Abra uma [Issue](https://github.com/NMG661/MusicPlay/issues) descrevendo o apare
 
 As novidades de cada versão estão no [CHANGELOG.md](CHANGELOG.md). Resumo:
 
-- **3.14** — Notificação com faixa anterior e próxima faixa por padrão (até 5 botões, sem favoritar); nova configuração de widget com prévia em tempo real, 5 temas, transparência, abas, checkboxes, fila e botão de adicionar à playlist; opção "Ver prévia em tempo real" dentro do app.
+- **3.15** — Notificação com faixa anterior e próxima faixa por padrão (até 5 botões, sem favoritar); nova configuração de widget com prévia em tempo real, 5 temas, transparência, abas, checkboxes, fila e botão de adicionar à playlist; opção "Ver prévia em tempo real" dentro do app.
 - **3.13** — Vídeos como áudio, varredura DSD, modo de áudio direto (sem DSP), notificação reformulada, widgets 2×2/4×1/4×2 com configuração por widget e idiomas PT/EN/ES.
 - **3.9 – 3.12** — Base do player: ordem de reprodução fiel à lista, correções de navegação, visual por categorias, tema inicial e tutorial, backup e transferência.
 
@@ -220,6 +220,6 @@ Este repositório tem finalidade exclusiva de **distribuição do aplicativo em 
 
 Feito com carinho para quem ama música. 🎧
 
-[⬇ Baixar MusicPlay](https://github.com/NMG661/MusicPlay/raw/main/apk/MusicPlay-v3.14.apk)
+[⬇ Baixar MusicPlay](https://github.com/NMG661/MusicPlay/raw/main/apk/MusicPlay-v3.15.apk)
 
 </div>
