@@ -24,7 +24,7 @@
 | **Versão atual** | 3.17 (versionCode 20) |
 | **Arquivo** | `MusicPlay-v3.17.apk` (4,5 MB) |
 | **Requisitos** | Android 7.0 (API 24) ou superior |
-| **SHA-256** | `B3F8C54AA822369941C206D65836577C618D14F43D6E026C14CC34DDE39F1932` |
+| **SHA-256** | `BE29A9782D61F924D9014FF13F4E589E783688BCF172ED5697F920FE222EBBF8` |
 | **Licença** | Gratuito · proprietário (somente binário) · sem anúncios |
 
 **Baixar agora:** [MusicPlay-v3.17.apk](https://github.com/NMG661/MusicPlay/raw/main/apk/MusicPlay-v3.17.apk)
