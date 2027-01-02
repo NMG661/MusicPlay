@@ -2,6 +2,34 @@
 
 Todas as versões distribuídas publicamente ficam neste repositório em [`apk/`](apk/) e, quando disponíveis, em [Releases](https://github.com/NMG661/MusicPlay/releases).
 
+## 3.17 — 02/01/2027
+
+**Animações e polish visual (Motion unificado)**
+- Padrão de movimento único `Motion.kt`: todas as animações respeitam a opção do Android **"Remover animações"** (ANIMATOR_DURATION_SCALE = 0) e usam durações consistentes (botão 110 ms, ícones 170 ms, conteúdo 220 ms, capas 300 ms, menus 180 ms, listas 200 ms).
+- **Play/Pause**: transição suave entre ícones (fade + escala) + escala ao pressionar (0.9x) + resposta imediata.
+- **Título da faixa atual**: muda suavemente para a cor de destaque do tema (`animateColorAsState`).
+- **Equalizador (NowPlayingBars)**: 3–4 barras animadas só quando a reprodução **realmente avança** (`isActuallyPlaying`); ao pausar descem suavemente para altura fixa sem "pulo"; transição ao trocar de faixa.
+- **Capa do player**: dissolução suave + leve escala (fade + scaleIn/scaleOut 300 ms) ao trocar de faixa; gesto de arrasto já existente mantido.
+- **Barra de progresso**: progresso contínuo entre atualizações do player (sem saltos no tempo), thumb cresce ao tocar/arrastar (14→22 dp), tempo sem saltos.
+- **Favoritos**: ícone preenchendo suavemente (fade + escala + mudança de cor animada 170 ms).
+- **Busca**: campo expandindo/fechando com slide + fade; resultados com `animateItem` (entrada/saída 200 ms); estado "sem resultados" com fade discreto.
+- **Abas (Início/Músicas/Artistas/Álbuns/Pastas/Playlists/Gêneros)**: transição direcional curta (`AnimatedContent` 220 ms) ao trocar.
+- **Reordenação na fila (`QueueSheet`)**: item acompanha o dedo, outros abrem espaço suavemente, retorno animado.
+- **Itens de playlist**: entrada/saída com `animateItem`; botões com escala ao pressionar; menus/sheets com fade+slide 180 ms.
+- **Mensagens de confirmação (Desfazer)**: entram subindo e somem com fade.
+- **Switches/interruptores**: animação suave de estado.
+- **Carregamento de capas**: fade-in progressivo ao rolar listas.
+
+**Religação automática de músicas movidas/renomeadas**
+- Novo `PlaylistRelinker`: ao varrer a biblioteca, o app compara título, artista, álbum, duração, tamanho, nome do arquivo, pasta, gênero, ano e faixa para religar entradas órfãs de playlists (IDs antigos que o Android reatribuiu ao mover arquivos no cartão SD). Funciona mesmo após reiniciar o app (índice salvo em `library_index.json`).
+
+**Playlists**
+- Contagem mostrada como "X de Y músicas" quando algumas faixas não são encontradas na biblioteca atual (ex.: movidas para outro cartão/pasta).
+
+**Correções**
+- `isActuallyPlaying`: equalizador só anima quando a posição avança de verdade (não em buffer/travado).
+- NowPlayingBars: ao pausar, barras descem suavemente até altura fixa.
+
 ## 3.16 — 02/01/2027
 
 **Destaque da música tocando**
