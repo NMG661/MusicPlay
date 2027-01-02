@@ -29,6 +29,20 @@ Todas as versões distribuídas publicamente ficam neste repositório em [`apk/`
 **Correções**
 - `isActuallyPlaying`: equalizador só anima quando a posição avança de verdade (não em buffer/travado).
 - NowPlayingBars: ao pausar, barras descem suavemente até altura fixa.
+- Barra de progresso: reset instantâneo ao trocar de faixa (sem efeito "vai do final ao início").
+
+**Mini Player redesenhado**
+- 3 botões fixos de controle: **Anterior**, **Play/Pause**, **Próxima** (substituindo o botão de expansão).
+- Botão **Favorito** sempre visível, em área independente do texto.
+- Texto (título/artista) com largura dinâmica limitada à área dos controles — nunca fica atrás dos botões.
+- **Marquee** (texto deslizante): quando o título ou artista é longo, desliza da direita para a esquerda com pausa no início/fim, só quando necessário.
+- Proteção dos botões: área reservada fixa, texto com truncamento dinâmico.
+- Desempenho: animação suave, só quando o texto ultrapassa o limite, reinicia ao trocar de faixa.
+
+**Seleção de intervalo (range selection)**
+- Em listas (Músicas, Favoritos, Playlists, Busca, Início): toque longo no primeiro item, role a lista, toque longo no último → seleciona **todos os itens entre os dois** automaticamente.
+- Funciona em Músicas, Favoritos, resultados de busca, aba Início e playlists.
+- Visual: itens selecionados ficam destacados; contador na barra superior.
 
 ## 3.16 — 02/01/2027
 

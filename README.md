@@ -24,7 +24,7 @@
 | **Versão atual** | 3.17 (versionCode 20) |
 | **Arquivo** | `MusicPlay-v3.17.apk` (4,5 MB) |
 | **Requisitos** | Android 7.0 (API 24) ou superior |
-| **SHA-256** | `75DB028CEC7B223144942841788467973080420AAFFA8EB2214869B1D9C6C963` |
+| **SHA-256** | `B3F8C54AA822369941C206D65836577C618D14F43D6E026C14CC34DDE39F1932` |
 | **Licença** | Gratuito · proprietário (somente binário) · sem anúncios |
 
 **Baixar agora:** [MusicPlay-v3.17.apk](https://github.com/NMG661/MusicPlay/raw/main/apk/MusicPlay-v3.17.apk)
@@ -196,7 +196,7 @@ Abra uma [Issue](https://github.com/NMG661/MusicPlay/issues) descrevendo o apare
 
 As novidades de cada versão estão no [CHANGELOG.md](CHANGELOG.md). Resumo:
 
-- **3.17** — Animações unificadas (Motion.kt) respeitando "Remover animações": play/pause, título, equalizador, capa, progresso, favorito, busca, abas, reordenação, confirmações, switches; religação automática de músicas movidas/renomeadas em playlists (PlaylistRelinker + library_index.json); contagem "X de Y" quando faixas não encontradas; equalizador só anima com reprodução real avançando (`isActuallyPlaying`); NowPlayingBars sem pulo ao pausar.
+- **3.17** — Animações unificadas (Motion.kt) respeitando "Remover animações": play/pause, título, equalizador, capa, progresso, favorito, busca, abas, reordenação, confirmações, switches; religação automática de músicas movidas/renomeadas em playlists (PlaylistRelinker + library_index.json); contagem "X de Y" quando faixas não encontradas; equalizador só anima com reprodução real avançando (`isActuallyPlaying`); NowPlayingBars sem pulo ao pausar; **Mini Player redesenhado**: 3 botões fixos (Anterior/Play/Próxima), favorito sempre visível, Marquee em títulos longos, área reservada para controles; **Seleção de intervalo**: toque longo no primeiro item, role, toque longo no último → seleciona todos entre eles (Músicas, Favoritos, Busca, Início, Playlists); reset instantâneo da barra de progresso ao trocar de faixa.
 - **3.16** — Destaque da música tocando com barras animadas, aleatório em ciclos sem repetição, retomada exata após encerramento, reordenação/edição de playlists com desfazer, equalizador com gráfico de frequências, transições no player, modo som inteligente no sono e tela Importar músicas (Compartilhar → MusicPlay)
 - **3.15** — Notificação com faixa anterior e próxima faixa por padrão (até 5 botões, sem favoritar); nova configuração de widget com prévia em tempo real, 5 temas, transparência, abas, checkboxes, fila e botão de adicionar à playlist; opção "Ver prévia em tempo real" dentro do app.
 - **3.13** — Vídeos como áudio, varredura DSD, modo de áudio direto (sem DSP), notificação reformulada, widgets 2×2/4×1/4×2 com configuração por widget e idiomas PT/EN/ES.
